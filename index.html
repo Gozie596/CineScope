@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zelunor | Discover Movies</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <img src="assets/images/Zelunor Cinematic Streaming Logo.png" alt="CineScope Logo" class="logo">
+           <a href="#home">Home</a>
+           <a href="library.html">Library</a>
+           <a href="#discover">Discover</a>
+           <a href="#watchlist">Watchlist</a> 
+        </nav>
+    </header>
+
+    <main>
+        <section class="search" id="discover">
+            <input type="text" placeholder="Search for movies...." id="search-input">
+
+            <button id="search-btn">Search</button>
+        </section>
+
+       
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="featured-label">FEATURED MOVIE</span>
+
+        <h1 id="hero-title">Dune: Part Three</h1>
+
+        <p id="hero-description">
+            Set nearly two decades after Paul Atreides seizes the Imperium,
+            following the fallout of his rule and a galaxy-wide holy war.
+        </p>
+
+        <button type="button" id="hero-button">
+            Explore Movies
+        </button>
+
+    </div>
+
+    <div class="hero-navigation">
+
+        <button type="button" id="prev-movie" aria-label="Previous movie">
+            &#10094;
+        </button>
+
+        <span id="hero-counter">1 / 4</span>
+
+        <button type="button" id="next-movie" aria-label="Next movie">
+            &#10095;
+        </button>
+
+    </div>
+
+</section>
+
+         
+     <section id="genre-section">
+
+    <h2>Explore by Genre</h2>
+
+    <div class="genre-container" id="genre-container">
+        <button class="genre-btn active" id="all-movies-btn">
+             All Movies
+        </button>
+        <!-- Genre buttons will appear here -->
+    </div>
+
+    </section>
+
+        <section class="trending" id="movie-section">
+            <h2 id="movie-heading">Trending Movies</h2>
+
+            <div class="insert">
+
+            </div>
+        </section>
+
+        <section id="continue-watching">
+    <h2>Continue Watching</h2>
+
+    <div class="continue-watching-container"></div>
+</section>
+
+        <section class="watchlist" id="watchlist">
+         <h2>My Watchlist</h2>
+
+         <div class="watchlist-container">
+
+         </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Zelunor 2026. All rights reserved.</p>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>

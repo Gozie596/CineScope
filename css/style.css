@@ -1,0 +1,1169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0b0f;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    gap: 280px;
+}
+
+.logo{
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+.search{
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 600px;
+    margin-top: 15px;
+    margin-bottom: 50px;
+    margin-left: 500px;
+}
+
+.search input{
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: black;
+    border: #0b0b0f;
+    flex: 1;
+}
+
+.search button{
+    background-color: #f04438;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    border: #f04438;
+    cursor: pointer;
+}
+
+.search button:hover{
+    transition: 0.5s;
+    background-color: white;
+    color: #f04438;
+}
+
+.trending h2{
+    font-size: 50px;
+    font-weight: 500;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.insert{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+.hero {
+    background-color: #15151d;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 95px 70px;
+    min-height: 700px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+
+    position: relative;
+    overflow: hidden;
+
+    border-radius: 15px;
+    margin: 30px 20px;
+}
+
+/* Hero content */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.featured-label {
+    display: inline-block;
+    color: #f04438;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #d4d4d8;
+    max-width: 650px;
+    margin-bottom: 25px;
+}
+
+#hero-button {
+    background-color: #f04438;
+    color: #ffffff;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: fit-content;
+    font-size: 15px;
+    transition: background-color 0.3s ease;
+}
+
+#hero-button:hover {
+    background-color: #d83228;
+}
+
+/* Carousel navigation */
+
+.hero-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-navigation button {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.hero-navigation button:hover {
+    background-color: #f04438;
+}
+
+#hero-counter {
+    color: white;
+    font-size: 14px;
+}
+
+.movie-card {
+    background-color: #15151d;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: translateY(-5px);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.movie-card-content {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.movie-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.movie-card-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #f04438;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.movie-card p {
+    color: #a1a1aa;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.explore-btn,
+.watchlist-btn {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.explore-btn {
+    background-color: #f04438;
+    color: white;
+}
+
+.watchlist-btn {
+    background-color: #292933;
+    color: white;
+}
+
+.explore-btn:hover {
+    background-color: #d83228;
+}
+
+.watchlist-btn:hover {
+    background-color: #3b3b49;
+}
+
+.watchlist-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 500px;
+}
+
+.watchlist h2{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.remove-btn {
+    background-color: #33333d;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    background-color: #f04438;
+}
+
+/* TABLETS */
+@media (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    nav img {
+        height: 70px;
+        width: auto;
+    }
+
+    .hero {
+        padding: 50px 30px;
+        margin: 20px 10px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .trending h2 {
+        font-size: 36px;
+    }
+
+    .insert {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* MOBILE PHONES */
+@media (max-width: 480px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .search {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    margin: 25px auto;
+}
+
+.search input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+}
+    
+
+   
+
+    .hero {
+    width: auto;
+    max-width: 100%;
+    margin: 20px 10px;
+    padding: 35px 20px;
+    min-height: 320px;
+}
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .trending {
+    padding: 20px;
+}
+
+    .trending h2 {
+        font-size: 28px;
+    }
+
+    .insert {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+}
+@media (max-width: 600px) {
+    .watchlist-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 45px 25px;
+        min-height: 420px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+}
+
+/* MOVIE DETAILS PAGE */
+
+.movie-card {
+    background: #15151d;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+.movie-card-content {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.movie-card-content h3 {
+    font-size: 18px;
+    color: #fff;
+}
+
+.movie-card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #a1a1aa;
+    font-size: 13px;
+}
+
+.movie-card-content p {
+    color: #a1a1aa;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 67px;
+}
+
+.movie-card-content button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.movie-card-content .explore-btn {
+    background: #f04438;
+    color: white;
+}
+
+.movie-card-content .watchlist-btn {
+    background: #292933;
+    color: white;
+    transition: background 0.3s ease;
+}
+
+.movie-card-content .watchlist-btn:hover {
+    background: #3c3c49;
+}
+
+.movie-hero {
+    min-height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 80px 60px;
+}
+
+.movie-info {
+    max-width: 700px;
+}
+
+.movie-info h1 {
+    font-size: 52px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.movie-info p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #d4d4d8;
+    margin-bottom: 25px;
+}
+
+.movie-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    color: #f04438;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+#movie-details {
+    width: 100%;
+    min-height: 100vh;
+}
+
+@media (max-width: 600px) {
+
+    .movie-hero {
+        padding: 50px 25px;
+        min-height: 550px;
+    }
+
+    .movie-info h1 {
+        font-size: 34px;
+    }
+
+    .movie-info p {
+        font-size: 14px;
+    }
+
+}
+
+#movie-genres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.genre-tag {
+    background-color: rgba(240, 68, 56, 0.15);
+    color: #f04438;
+    padding: 8px 15px;
+    border: 1px solid rgba(240, 68, 56, 0.4);
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.movie-poster img {
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.movie-hero {
+    gap: 50px;
+}
+
+@media (max-width: 700px) {
+    .movie-hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .movie-poster img {
+        width: 200px;
+    }
+}
+
+.trailer-section {
+    padding: 60px;
+    background-color: #0b0b0f;
+}
+
+.trailer-section h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+#movie-trailer iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+    .trailer-section {
+        padding: 30px 20px;
+    }
+}
+
+
+.watch-page {
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.watch-page h1 {
+    margin-bottom: 25px;
+}
+
+.video-container {
+    width: 100%;
+    background: #000;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.video-container video {
+    width: 100%;
+    display: block;
+    aspect-ratio: 16 / 9;
+}
+
+#watch-description {
+    color: #a1a1aa;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .watch-page {
+        padding: 20px;
+    }
+}
+
+
+/* CINESCOPE WATCH PAGE */
+
+.watch-page {
+    padding: 40px 5%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.watch-page h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.video-container {
+    width: 100%;
+    background: #000;
+    border: 1px solid #292933;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.5);
+}
+
+.video-container video {
+    width: 100%;
+    display: block;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+}
+
+#watch-description {
+    color: #a1a1aa;
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 900px;
+    margin-top: 22px;
+}
+
+@media (max-width: 768px) {
+    .watch-page {
+        padding: 25px 15px;
+    }
+
+    .watch-page h1 {
+        font-size: 24px;
+    }
+}
+
+
+.watch-movie-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.watch-movie-info img {
+    width: 130px;
+    border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+    .watch-movie-info {
+        flex-direction: column;
+    }
+
+    .watch-movie-info img {
+        width: 110px;
+    }
+}
+
+#back-btn {
+    width: auto;
+    padding: 12px 20px;
+    margin-bottom: 25px;
+}
+
+.video-container {
+    position: relative;
+}
+
+#video-loading {
+    color: #ffffff;
+    text-align: center;
+    padding: 12px;
+    background: #15151d;
+}
+
+#continue-watching {
+    padding: 40px 5%;
+}
+
+#continue-watching h2 {
+    margin-bottom: 20px;
+}
+
+.continue-watching-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.continue-card {
+    background: #15151d;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 15px;
+}
+
+.continue-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.continue-card h3 {
+    margin-top: 12px;
+}
+
+.progress-bar {
+    height: 6px;
+    background: #292933;
+    border-radius: 10px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #f04438;
+}
+
+.continue-btn {
+    width: 100%;
+    padding: 11px;
+    background: #f04438;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .continue-watching-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .continue-watching-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.movie-card-content .remove-btn {
+    background: #292933;
+    color: white;
+    transition: background 0.3s ease;
+}
+
+.movie-card-content .remove-btn:hover {
+    background: #b42318;
+}
+
+#genre-section {
+    padding: 40px 5%;
+}
+
+#genre-section h2 {
+    margin-bottom: 20px;
+}
+
+.genre-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.genre-btn {
+    padding: 10px 20px;
+    background: #15151d;
+    color: white;
+    border: 1px solid #292933;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.genre-btn:hover {
+    background: #f04438;
+    border-color: #f04438;
+}
+
+.genre-btn.active {
+    background: #f04438;
+    border-color: #f04438;
+    color: white;
+}
+
+/* =========================
+   ZELUNOR WATCH PAGE
+========================= */
+
+.watch-page {
+    min-height: 100vh;
+    padding: 35px 6%;
+    background: #0b0b0f;
+}
+
+.watch-page h1 {
+    font-size: 32px;
+    margin: 25px 0;
+}
+
+/* BACK BUTTON */
+
+#back-btn {
+    background: transparent;
+    border: 1px solid #f04438;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#back-btn:hover {
+    background: #f04438;
+}
+
+/* VIDEO PLAYER */
+
+.video-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    background: #000;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.5);
+}
+
+#movie-player {
+    width: 100%;
+    display: block;
+    aspect-ratio: 16 / 9;
+    background: #000;
+}
+
+#video-loading {
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MOVIE INFORMATION */
+
+.watch-movie-info {
+    max-width: 1100px;
+    margin: 35px auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    background: #18181f;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.watch-movie-info img {
+    width: 160px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.watch-details {
+    flex: 1;
+}
+
+.watch-details h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.watch-details p {
+    color: #aaa;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .watch-page {
+        padding: 25px 4%;
+    }
+
+    .watch-page h1 {
+        font-size: 25px;
+    }
+
+    .watch-movie-info {
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .watch-movie-info img {
+        width: 130px;
+    }
+
+}
+.watch-details p {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.library-body {
+    background: #0b0b0f;
+    color: white;
+    min-height: 100vh;
+}
+
+/* NAVIGATION */
+
+.library-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 6%;
+    background: #101015;
+    border-bottom: 1px solid #25252d;
+}
+
+.library-nav h2 {
+    color: #f04438;
+    letter-spacing: 2px;
+}
+
+.library-nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.library-nav-links a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.library-nav-links a:hover {
+    color: #f04438;
+}
+
+/* MAIN PAGE */
+
+.library-page {
+    padding: 55px 6%;
+}
+
+/* HEADER */
+
+.library-header {
+    margin-bottom: 55px;
+}
+
+.library-label {
+    color: #f04438;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.library-header h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.library-header p {
+    color: #aaa;
+    font-size: 16px;
+}
+
+/* SECTION HEADING */
+
+.library-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.library-section-heading h2 {
+    font-size: 23px;
+}
+
+.library-section-heading span {
+    color: #f04438;
+    font-size: 13px;
+}
+
+/* SEARCH */
+
+#library-search {
+    width: 100%;
+    max-width: 450px;
+    padding: 14px 16px;
+    margin-bottom: 35px;
+    border: 1px solid #333;
+    border-radius: 6px;
+    background: #18181f;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+#library-search:focus {
+    border-color: #f04438;
+}
+
+/* MOVIE GRID */
+
+#library-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* MOVIE CARDS */
+
+.library-card {
+    background: #18181f;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.library-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+.library-card img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    display: block;
+}
+
+.library-card-info {
+    padding: 18px;
+}
+
+.library-card-info h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.library-rating {
+    color: #f5c518;
+    margin-bottom: 12px;
+}
+
+.library-description {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 18px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* STREAM BUTTON */
+
+.library-watch-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background: #f04438;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.library-watch-btn:hover {
+    background: #c92f25;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .library-nav {
+        padding: 18px 4%;
+    }
+
+    .library-nav-links {
+        gap: 13px;
+    }
+
+    .library-nav-links a {
+        font-size: 12px;
+    }
+
+    .library-page {
+        padding: 35px 4%;
+    }
+
+    .library-header h1 {
+        font-size: 32px;
+    }
+
+    #library-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .library-card img {
+        height: 220px;
+    }
+
+    .library-card-info {
+        padding: 12px;
+    }
+
+}

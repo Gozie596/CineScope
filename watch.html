@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Movie | ZELUNOR</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>ZELUNOR</h2>
+        <a href="index.html">Home</a>
+    </nav>
+
+    <main class="watch-page">
+
+        <button id="back-btn" class="explore-btn">
+            ← Back to Library
+        </button>
+
+        <h1 id="watch-title">Now Watching</h1>
+
+        <div class="video-container">
+            <p id="video-loading">Loading video...</p>
+
+            <video id="movie-player" controls>
+                Your browser does not support video playback.
+            </video>
+        </div>
+
+        <section class="watch-movie-info">
+
+            <img id="watch-poster" src="" alt="Movie Poster">
+
+            <div class="watch-details">
+                <h2 id="watch-info-title"></h2>
+
+                <p id="watch-description">
+                    Enjoy your movie on ZELUNOR.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/library.js"></script>
+    <script src="js/watch.js"></script>
+
+</body>
+</html>
